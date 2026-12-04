@@ -1,0 +1,35 @@
+@import 'tailwindcss';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../views/**/*.blade.php';
+
+@theme {
+    --font-display: 'Space Grotesk', ui-sans-serif, system-ui, sans-serif;
+    --font-sans: 'DM Sans', ui-sans-serif, system-ui, sans-serif;
+
+    --color-bauhaus-surface: #fcf9f8;
+    --color-bauhaus-paper: #f7f5ee;
+    --color-bauhaus-container: #f0edec;
+    --color-bauhaus-white: #ffffff;
+    --color-bauhaus-ink: #1c1b1b;
+    --color-bauhaus-muted: #5b403f;
+    --color-bauhaus-red: #b7102a;
+    --color-bauhaus-red-bright: #db313f;
+    --color-bauhaus-yellow: #fdab12;
+    --color-bauhaus-yellow-soft: #ffddb3;
+    --color-bauhaus-blue: #465b8b;
+    --color-bauhaus-blue-soft: #d9e2ff;
+}
+
+@layer utilities {
+    .shadow-bauhaus {
+        box-shadow: 4px 4px 0px #1c1b1b;
+    }
+    .shadow-bauhaus-sm {
+        box-shadow: 2px 2px 0px #1c1b1b;
+    }
+    .tabular-nums {
+        font-variant-numeric: tabular-nums;
+    }
+}
